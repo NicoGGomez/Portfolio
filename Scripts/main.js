@@ -144,6 +144,53 @@ const projectModalImage = document.getElementById(
 const projects = {
 
     /* =================================================
+       TICKET YA
+    ================================================= */
+
+    "ticket-ya": {
+        category: "Full Stack / Microservicios",
+
+        title: "Ticket Ya",
+
+        image: "./Assets/imgs/proyectos/foto11.jpeg",
+
+        description:
+            "Desarrollé TicketYa, una plataforma web de gestión y venta " +
+            "de entradas para eventos. La aplicación permite explorar " +
+            "eventos publicados, consultar información detallada, " +
+            "registrarse e iniciar sesión, y realizar la compra de entradas. " +
+            "También implementé un panel de administración para gestionar " +
+            "eventos, incluyendo su creación, edición y control de estados " +
+            "(borrador, publicado y cancelado). " +
+            "El backend está desarrollado con una arquitectura de " +
+            "microservicios utilizando Spring Boot, con servicios " +
+            "independientes para identidad, catálogo y gestión, " +
+            "comunicación a través de un API Gateway y autenticación " +
+            "mediante JWT.",
+
+        technologies: [
+            "React",
+            "JavaScript",
+            "Spring Boot",
+            "Java",
+            "Microservices",
+            "Spring Security",
+            "JWT",
+            "API Gateway",
+            "MongoDB",
+            "PostgreSQL",
+            "Docker",
+            "Docker Compose"
+        ],
+
+        video: "https://res.cloudinary.com/dyhfcnn0/video/upload/v1795800345/1127.mp4",
+
+        demo: "https://github.com/JulianYaniez/Arqui-web",
+
+        github: "https://github.com/JulianYaniez/Arqui-web"
+    },
+
+    /* =================================================
        VIBE
     ================================================= */
 
