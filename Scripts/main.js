@@ -175,9 +175,9 @@ const projects = {
 
         video: "",
 
-        demo: "",
+        demo: "https://auroravoiceassistant.netlify.app/",
 
-        github: ""
+        github: "https://github.com/NicoGGomez/Aurora"
     },
 
     /* =================================================
