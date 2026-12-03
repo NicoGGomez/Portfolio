@@ -144,6 +144,43 @@ const projectModalImage = document.getElementById(
 const projects = {
 
     /* =================================================
+        AURORA
+    ================================================= */
+
+    "aurora": {
+        category: "Inteligencia Artificial / Asistente Virtual",
+
+        title: "Aurora",
+
+        image: "./Assets/imgs/proyectos/foto12.png",
+
+        description:
+            "Desarrollé Aurora, un asistente virtual de escritorio " +
+            "que permite interactuar mediante comandos de voz y " +
+            "procesamiento de lenguaje natural. El proyecto utiliza " +
+            "reconocimiento de voz para interpretar las instrucciones " +
+            "del usuario y generar respuestas de manera conversacional. " +
+            "Implementé Whisper para la transcripción de audio, junto " +
+            "con herramientas de reconocimiento de voz y procesamiento " +
+            "de audio para mejorar la interacción. Además, desarrollé " +
+            "una interfaz gráfica de escritorio utilizando PySide6 y QML, " +
+            "buscando ofrecer una experiencia de uso intuitiva y fluida.",
+
+        technologies: [
+            "Python",
+            "Speech Recognition",
+            "SoundDevice",
+            "OpenAI API"
+        ],
+
+        video: "",
+
+        demo: "",
+
+        github: ""
+    },
+
+    /* =================================================
        TICKET YA
     ================================================= */
 
