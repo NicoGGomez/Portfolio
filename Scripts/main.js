@@ -144,6 +144,42 @@ const projectModalImage = document.getElementById(
 const projects = {
 
     /* =================================================
+        WINDOWS OPTIMIZER
+    ================================================= */
+
+    "windows-optimizer": {
+        category: "Optimización de Windows / Aplicación de escritorio",
+
+        title: "Windows Optimizer",
+
+        image: "./Assets/imgs/proyectos/foto13.png",
+
+        description:
+            "Desarrollé Windows Optimizer, una aplicación de escritorio " +
+            "diseñada para personalizar y optimizar la experiencia visual " +
+            "de Windows 11. Permite administrar configuraciones relacionadas " +
+            "con las animaciones del sistema y los efectos de transparencia, " +
+            "brindando al usuario mayor control sobre la apariencia y el " +
+            "comportamiento de su entorno de trabajo. El proyecto fue " +
+            "desarrollado en Python, incorporando una interfaz gráfica " +
+            "y un ejecutable propio para facilitar su instalación y uso.",
+
+        technologies: [
+            "Python",
+            "PySide6",
+            "QML",
+            "Windows",
+            "Inno Setup"
+        ],
+
+        video: "",
+
+        demo: "https://windowsoptimizer.netlify.app/",
+
+        github: "https://github.com/NicoGGomez/WindowsOptimizer"
+    },
+
+    /* =================================================
         AURORA
     ================================================= */
 
